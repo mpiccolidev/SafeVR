@@ -7,11 +7,15 @@ URL prevista: https://mpiccolidev.github.io/SafeVR/ (si se usa esa cuenta y nomb
 - Privacy Policy: privacy.html
 - External Support Link: support.html
 - Terms of Service: terms.html
+- English pages: index.en.html, privacy.en.html, support.en.html, terms.en.html.
+- Downloadable Spanish PDFs: docs/SafeVR_Manual_de_usuario.pdf, docs/SafeVR_Ficha_instructor.pdf, docs/SafeVR_Guia_comercial.pdf. English editions can be added to the same section once provided.
+
+To update the English pages after editing Spanish copy, run `python3 tools/build_english.py` (requires `lxml`). The builder stops if new visible text lacks a translation. The theme and ES/EN selectors are shared by all four pages; the English support form also produces an English report.
 
 Antes de publicar o presentar a Meta: confirmar responsable institucional, correos, derechos sobre imágenes y tratamiento real de datos de la build (SDK, tracking, reportes, almacenamiento, telemetría y servicios); aprobar textos legales. La política y términos se entregan como borradores. Soporte reutiliza vrlab.cys@gmail.com, privacidad info@cyssa.com.ar, sujetos a aprobación para SafeVR. El formulario no envía automáticamente: mailto, copiar y TXT. Probar las tres alternativas en PC, móvil y navegador Quest. No subir APK, keystore, secretos o fuentes privadas a este repositorio público.
 
 ## SEO y video
-- Canonical, Open Graph, JSON-LD, favicon y sitemap.xml. El sitemap incluye solo la home. Páginas legales y soporte públicas con noindex,follow; no bloquear su rastreo. No se incluye robots.txt porque GitHub Pages sirve este sitio en un subdirectorio y robots.txt solo funciona en la raíz del host.
+- Canonical, Open Graph, JSON-LD, favicon y sitemap.xml. El sitemap incluye la home en español e inglés. Páginas legales y soporte públicas con noindex,follow; no bloquear su rastreo. No se incluye robots.txt porque GitHub Pages sirve este sitio en un subdirectorio y robots.txt solo funciona en la raíz del host.
 - Confirmar URL pública exacta (incluyendo mayúsculas) antes de publicar; si cambia, actualizar canonical, Open Graph, JSON-LD y sitemap.
 - En Google Search Console, propiedad de prefijo https://mpiccolidev.github.io/SafeVR/, enviar sitemap.xml e inspeccionar la home y solicitar indexación. Conservar el archivo HTML de verificación existente en GitHub.
-- Video https://youtu.be/WsemEzCeh-0: carga bajo demanda en modo privacidad mejorada; enlace alternativo directo. Comprobar reproducción pública y permisos de inserción, no verificados aquí.
+- El video de evaluación se aloja localmente en fragmentos dentro de assets/evaluacion y se carga a pedido.
