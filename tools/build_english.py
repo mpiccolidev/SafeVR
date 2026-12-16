@@ -312,8 +312,53 @@ Ej. 0.1.0|||E.g. 0.1.0
 Resumen breve|||Brief summary
 ¿Qué sucedió o qué querés consultar?|||What happened or what would you like to ask?
 1. Abrí...&#10;2. Seleccioné...|||1. Opened...&#10;2. Selected...
+Innová en seguridad industrial con realidad virtual.|||Explore a new way to learn industrial safety in VR.
+Recorré una planta virtual, prepará tu equipo y enfrentá desafíos de inspección, prevención y logística. Una puerta de entrada a la industria para desarrollar criterio y confianza sin exponerte a los peligros de una planta real.|||Explore a virtual industrial site, prepare your equipment and take on inspection, prevention and logistics challenges. A first step into industry that helps build judgment and confidence without exposure to the hazards of a real facility.
+Captura tomada dentro del simulador SafeVR.|||Screenshot captured inside the SafeVR simulator.
+Elegí un sector del mapa y descubrí los espacios y actividades que vas a encontrar durante tu visita.|||Choose a sector on the map and discover the places and activities you will find during your visit.
+Tocá un pictograma para conocer el sector; volvé a tocarlo para cerrar la vista.|||Select an icon to explore a sector; select it again to close the view.
+Empezá tu recorrido por la industria.|||Start your journey through industry.
+Acompañá al guía virtual desde el ingreso. Escuchalo atentamente, seguí sus indicaciones y elegí tu rol o actividad. La tablet y el plano te ayudan a orientarte mientras descubrís la planta.|||Follow the virtual guide from the entrance. Listen closely, follow the directions and choose your role or activity. The tablet and map help you find your way as you explore the site.
+Conocé cómo se organiza el trabajo industrial y empezá a tomar decisiones en un entorno que invita a explorar, preguntar y volver a intentar.|||Discover how industrial work is organized and start making decisions in an environment where you can explore, ask questions and try again.
+Prepará tu equipo antes de entrar.|||Get your equipment ready before entering.
+Elegí entre doce familias de elementos de protección personal. Tomá cada pieza con las manos o usá los controles, colocala y comprobá tu preparación en la tablet y el espejo virtual.|||Choose from twelve categories of personal protective equipment. Pick up each item with your hands or controllers, put it on and check your setup on the tablet and virtual mirror.
+Observá el estado de cada elemento, detectá defectos, separá lo que no corresponde y completá los ajustes antes de avanzar.|||Inspect each item, spot defects, set aside unsuitable equipment and complete the checks before moving on.
+Comprobá tu preparación para avanzar.|||Check your preparation before moving on.
+Antes de ingresar a la nave, el control de acceso revisa tu equipo según la tarea elegida. Si falta algo, la tablet te ayuda a identificarlo y corregirlo.|||Before entering the industrial building, the access checkpoint reviews your equipment for the chosen task. If something is missing, the tablet helps you find and fix it.
+Aprendé a revisar tu preparación y a resolver los detalles que hacen la diferencia.|||Practice checking your preparation and resolving the details that make a difference.
+Detectá riesgos y decidí cómo actuar.|||Spot risks and decide what to do.
+Recorré el depósito con atención: puede haber obstrucciones, fugas, vapor, humo o un principio de incendio. Detectá hallazgos y registralos con reportes y fotografías cuando la tarea lo pida.|||Explore the warehouse carefully: you may encounter obstructions, leaks, steam, smoke or an emerging fire. Spot findings and document them with reports and photos when the task calls for it.
+Usá la hoja de análisis de trabajo seguro (ATS) del ejercicio para decidir si la tarea puede comenzar, debe pausarse o requiere evacuar. Cada escenario te invita a razonar antes de actuar.|||Use the exercise job safety analysis (JSA) sheet to decide whether work can begin, must pause or requires evacuation. Each scenario encourages you to think before acting.
+Diez desafíos para aprender haciendo.|||Ten challenges for hands-on learning.
+Elegí una orden y avanzá desde la recepción hasta la preparación y la toma de decisiones. La mayoría suma una práctica específica para aplicar lo aprendido.|||Choose a work order and move from reception to preparation and decision-making. Most also include a focused exercise to apply what you have learned.
+Pilotá, inspeccioná y resolvé.|||Fly, inspect and solve.
+Pilotá un dron dentro de la nave o al aire libre, observá la imagen de cámara y buscá objetivos de inspección. La señal, el entorno y la distancia forman parte del desafío.|||Fly a drone inside the building or outdoors, use its camera view and find inspection targets. Signal, surroundings and distance are part of the challenge.
+En logística, prepará pedidos y ubicá cajas en los lugares indicados. Podés practicar estas actividades durante la visita o como sesiones rápidas.|||In logistics, pick orders and place boxes in the marked locations. You can practice these activities during the visit or as quick sessions.
+Un mismo lugar, nuevos desafíos.|||One site, new challenges each time.
+Cambiá el horario, el clima y la frecuencia de incidentes para vivir recorridos diferentes. Gafas, respirador, protectores auditivos y un detector multigás con alarmas simuladas modifican lo que ves y escuchás.|||Change the time of day, weather and incident frequency for a different visit each time. Goggles, a respirator, hearing protection and a simulated multi-gas detector alter what you see and hear.
+Cada intento te ayuda a mejorar.|||Learn from every attempt.
+Al terminar, revisá cómo preparaste tu equipo, qué hallazgos registraste y por qué tomaste cada decisión. Volvé a intentarlo con nuevas condiciones para comparar tus resultados.|||At the end, review how you prepared your equipment, what you found and why you made each decision. Try again under new conditions and compare your results.
+Conocé una visita guiada y algunas de las tareas que podés practicar.|||See a guided visit and some of the tasks you can practice.
+Descubrí los espacios, equipos y situaciones de SafeVR a través de capturas del simulador y vistas de su artbook. Tocá una imagen para ampliarla.|||Discover SafeVR spaces, equipment and scenarios through simulator screenshots and views from its artbook. Select an image to enlarge it.
+Entrá a la experiencia con Meta Quest.|||Step into the experience with Meta Quest.
+Desarrollado en Unity para Meta Quest 3S. Interactuá con las manos o los controladores, consultá interfaces dentro del entorno y movete por el predio a tu ritmo.|||Built in Unity for Meta Quest 3S. Interact with your hands or controllers, use interfaces inside the environment and explore the site at your own pace.
+Profundizá en el recorrido y las actividades con los manuales y guías en español e inglés.|||Explore the visit and activities in more detail with manuals and guides in Spanish and English.
+¿Querés conocer más o compartir una idea para SafeVR? Escribinos.|||Want to learn more or share an idea for SafeVR? Get in touch.
+Empezá tu visita y conocé al guía.|||Start your visit and meet the guide.
+Elegí tu rol o actividad antes de avanzar.|||Choose your role or activity before moving on.
+Elegí y prepará tu equipo de protección.|||Choose and prepare your protective equipment.
+Detectá defectos y decidí qué elementos retirar.|||Spot defects and decide which items to set aside.
+Comprobá tu equipo para ingresar a la nave.|||Check your equipment before entering the industrial building.
+Prepará pedidos y explorá la logística.|||Pick orders and explore logistics.
+Recorré los puestos y desafíos de la planta.|||Explore work areas and challenges across the site.
+Inspeccioná el tanque y sus protecciones.|||Inspect the tank and its safety barriers.
+Explorá la nave desde otra altura.|||Explore the building from a different height.
+Observá y respondé a situaciones inesperadas.|||Observe and respond to unexpected situations.
+SafeVR: explorá una planta industrial en realidad virtual, prepará EPP y entrená decisiones de prevención, inspección y logística en Meta Quest.|||SafeVR: explore an industrial site in virtual reality, prepare PPE and practice prevention, inspection and logistics decisions on Meta Quest.
 """
 TRANSLATIONS = dict(line.split("|||", 1) for line in PAIRS.strip().splitlines())
+TRANSLATIONS.update({"Manos y controladores": "Hands and controllers",
+                     "Dos formas de interactuar": "Two ways to interact"})
 TRANSLATIONS["1. Abrí...\n2. Seleccioné..."] = "1. Opened...\n2. Selected..."
 UNCHANGED = {"SAFE", "VR", "Video", "×", "A", "B", "C", "D1", "D2", "D3", "T", "F", "X",
              "L", "Meta Quest 3S", "Meta Quest 3", "Meta Quest 2",
@@ -343,8 +388,8 @@ def build(page):
         el.tail = translated(el.tail, missing)
         for attr in ("alt", "aria-label", "placeholder", "data-title", "data-video-title", "data-description", "title", "content"):
             if attr in el.attrib and (attr != "content" or
-                    el.get("name") == "description" or
-                    el.get("property") in ("og:title", "og:description", "og:image:alt", "twitter:title", "twitter:description")):
+                    el.get("name") in ("description", "twitter:title", "twitter:description") or
+                    el.get("property") in ("og:title", "og:description", "og:image:alt")):
                 el.set(attr, translated(el.get(attr), missing))
         for attr in ("href",):
             if attr in el.attrib and el.get(attr).startswith(("index.html", "support.html", "privacy.html", "terms.html")):
