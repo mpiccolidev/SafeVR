@@ -313,7 +313,7 @@ Resumen breve|||Brief summary
 ¿Qué sucedió o qué querés consultar?|||What happened or what would you like to ask?
 1. Abrí...&#10;2. Seleccioné...|||1. Opened...&#10;2. Selected...
 Innová en seguridad industrial con realidad virtual.|||Explore a new way to learn industrial safety in VR.
-Recorré una planta virtual, prepará tu equipo y enfrentá desafíos de inspección, prevención y logística. Una puerta de entrada a la industria para desarrollar criterio y confianza sin exponerte a los peligros de una planta real.|||Explore a virtual industrial site, prepare your equipment and take on inspection, prevention and logistics challenges. A first step into industry that helps build judgment and confidence without exposure to the hazards of a real facility.
+Explorá una planta virtual, prepará tu equipo y practicá decisiones de seguridad en escenarios industriales.|||Explore a virtual industrial site, get your equipment ready and practice safety decisions in industrial scenarios.
 Captura tomada dentro del simulador SafeVR.|||Screenshot captured inside the SafeVR simulator.
 Elegí un sector del mapa y descubrí los espacios y actividades que vas a encontrar durante tu visita.|||Choose a sector on the map and discover the places and activities you will find during your visit.
 Tocá un pictograma para conocer el sector; volvé a tocarlo para cerrar la vista.|||Select an icon to explore a sector; select it again to close the view.
