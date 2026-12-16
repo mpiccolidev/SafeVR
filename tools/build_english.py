@@ -106,6 +106,10 @@ El resultado reúne la preparación de EPP, hallazgos, respuestas de la hoja ATS
 Las fotografías y resultados descritos se mantienen temporalmente durante la sesión. Las ponderaciones son provisionales y requieren validación pedagógica.|||The described photos and results are kept temporarily during the session. Scoring is provisional and requires educational validation.
 Recorrido del pañol · Artbook de desarrollo|||Equipment room tour · Development artbook
 VIDEO / DESARROLLO ACTUAL|||VIDEO / CURRENT DEVELOPMENT
+SafeVR en acción.|||SafeVR in action.
+Recorridos y prácticas del simulador.|||Simulator visits and training exercises.
+Portada del video de visitas de SafeVR|||Cover image for the SafeVR visits video
+Portada del video de tareas de SafeVR|||Cover image for the SafeVR tasks video
 SafeVR: evaluación de la visita.|||SafeVR: visit assessment.
 Demostración del prototipo y de la evaluación del participante.|||Demonstration of the prototype and participant assessment.
 Reproducir evaluación|||Play assessment video
@@ -165,7 +169,7 @@ El alojamiento mediante GitHub Pages y los servicios de correo y Meta pueden tra
 política de GitHub|||GitHub privacy policy
 y la|||and the
 política de Meta|||Meta privacy policy
-. No se incorporan scripts externos de analítica en este sitio. La página principal ofrece un video alojado aquí, que se descarga al pulsar reproducir. También incluye dos videos de YouTube: su reproductor se carga únicamente al pulsar reproducir y YouTube puede tratar datos conforme a su política de privacidad.|||. No external analytics scripts are included on this site. The home page offers a video hosted here, which downloads when you press play. It also includes two YouTube videos: their player loads only when you press play, and YouTube may process data under its privacy policy.
+. No se incorporan scripts externos de analítica en este sitio. La página principal incluye dos videos de YouTube con portadas alojadas aquí. El reproductor externo se carga únicamente al pulsar reproducir; YouTube puede tratar datos conforme a su política de privacidad.|||. No external analytics scripts are included on this site. The home page includes two YouTube videos with cover images hosted here. The external player loads only when you press play; YouTube may process data under its privacy policy.
 5. Conservación y seguridad|||5. Retention and security
 Los correos de soporte se conservarán durante el tiempo necesario para gestionar la consulta y cumplir obligaciones aplicables. El plazo y las medidas de conservación de eventuales datos de la app deben definirse antes de su publicación. Evitá enviar contraseñas, datos médicos, identificadores de clientes o información confidencial.|||Support emails are retained for as long as necessary to handle the request and comply with applicable obligations. The retention period and safeguards for any application data must be defined before release. Avoid sending passwords, medical data, client identifiers or confidential information.
 6. Derechos y eliminación de datos|||6. Rights and data deletion
