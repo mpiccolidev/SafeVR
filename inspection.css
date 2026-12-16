@@ -1,0 +1,31 @@
+/* Decorative inspection route. The page stays fully usable without JavaScript. */
+main{position:relative;overflow:clip}
+.inspection-route{position:absolute;top:var(--route-top,0px);left:max(15px,calc((100% - 1160px)/2 - 30px));height:var(--route-height,0px);width:2px;background:repeating-linear-gradient(to bottom,color-mix(in srgb,var(--accent) 28%,transparent) 0 8px,transparent 8px 16px);pointer-events:none;z-index:1}
+.inspection-route::before{content:"";position:absolute;inset:0;background:var(--accent);transform:scaleY(var(--route-progress,0));transform-origin:top;opacity:.7}
+.inspection-route::after{content:"";position:absolute;left:50%;top:var(--route-dot-y,0px);width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 15%,transparent),0 0 16px var(--accent);transform:translate(-50%,-50%)}
+.inspection-station{position:relative}
+.inspection-marker{position:absolute;left:-48px;top:0;width:28px;height:28px;display:block;border:1px solid color-mix(in srgb,var(--accent) 55%,transparent);border-radius:50%;pointer-events:none;z-index:2;transition:transform .4s ease,border-color .4s ease,box-shadow .4s ease}
+.inspection-marker::before,.inspection-marker::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.inspection-marker::before{inset:4px;border:1px dashed color-mix(in srgb,var(--accent) 65%,transparent)}
+.inspection-marker::after{inset:10px;background:var(--accent);box-shadow:0 0 10px color-mix(in srgb,var(--accent) 55%,transparent)}
+.inspection-station.is-current .inspection-marker{transform:scale(1.12);border-color:var(--accent);box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 10%,transparent)}
+.inspection-station.is-visited .inspection-marker::before{border-style:solid}
+.inspection-station[data-inspection="riesgos"].is-current .inspection-marker{animation:inspection-pulse 1.2s ease-out 1}
+.inspection-station[data-inspection="evaluacion"].is-current .inspection-marker::after{inset:6px;background:transparent;box-shadow:none;content:"✓";color:var(--accent);font:bold 15px/14px system-ui;text-align:center}
+.inspection-station.is-current>.eyebrow{filter:drop-shadow(0 0 7px color-mix(in srgb,var(--accent) 30%,transparent))}
+@keyframes inspection-pulse{50%{box-shadow:0 0 0 12px color-mix(in srgb,var(--accent) 12%,transparent)}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .feature figure a img,.gallery-grid a img{transition:transform .35s ease,filter .35s ease}
+ .feature figure a:hover img,.feature figure a:focus-visible img,.gallery-grid a:hover img,.gallery-grid a:focus-visible img{transform:scale(1.025);filter:brightness(1.1)}
+ .document-cards article,.youtube-card{transition:transform .3s ease,border-color .3s ease}
+ .document-cards article:hover,.youtube-card:hover{transform:translateY(-3px);border-color:var(--accent)}
+}
+@media(max-width:1250px){.inspection-marker{left:-36px}.inspection-route{left:max(15px,calc(4% - 25px))}}
+@media(max-width:700px){
+ .inspection-route{display:none}
+ .inspection-marker{position:relative;display:inline-block;left:auto;top:auto;width:23px;height:23px;margin:0 8px 0 0;vertical-align:middle}
+ .inspection-marker::before{inset:3px}.inspection-marker::after{inset:8px}
+ .inspection-station>.eyebrow{display:inline-block;vertical-align:middle}
+ .inspection-station[data-inspection="evaluacion"].is-current .inspection-marker::after{inset:4px;font-size:13px;line-height:13px}
+}
+@media(prefers-reduced-motion:reduce){.inspection-marker{transition:none;animation:none!important}.inspection-route{display:none}}
