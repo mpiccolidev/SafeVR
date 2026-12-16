@@ -192,9 +192,13 @@ Guardar TXT|||Save TXT
 DOCUMENTACIÓN / PDF|||DOCUMENTATION / PDF
 Manuales y guías de SafeVR.|||SafeVR manuals and guides.
 Descargá la documentación en español. Las versiones en inglés se incorporarán cuando estén disponibles.|||Download the Spanish documentation. English editions will be added when available.
+Manuales y guías disponibles en español e inglés.|||Manuals and guides available in Spanish and English.
 42 PÁGINAS · PDF · ES|||42 PAGES · PDF · ES
 1 PÁGINA · PDF · ES|||1 PAGE · PDF · ES
 7 PÁGINAS · PDF · ES|||7 PAGES · PDF · ES
+42 PÁGINAS · PDF · ES/EN|||42 PAGES · PDF · ES/EN
+1 PÁGINA · PDF · ES/EN|||1 PAGE · PDF · ES/EN
+7 PÁGINAS · PDF · ES/EN|||7 PAGES · PDF · ES/EN
 Manual de usuario|||User manual
 Visita, órdenes de trabajo, prácticas y evaluación. Para participantes, instructores y equipos de implementación.|||Visit, work orders, exercises and assessment. For participants, instructors and implementation teams.
 Descargar manual ↓|||Download Spanish manual ↓
@@ -204,6 +208,8 @@ Descargar ficha ↓|||Download Spanish sheet ↓
 Guía comercial|||Commercial guide
 Recorrido sugerido para una demostración breve de SafeVR.|||Suggested walkthrough for a brief SafeVR demonstration.
 Descargar guía ↓|||Download Spanish guide ↓
+Descargar ES ↓|||Download ES ↓
+Descargar EN ↓|||Download EN ↓
 INFORMACIÓN LEGAL / TERMS OF SERVICE|||LEGAL INFORMATION / TERMS OF SERVICE
 Borrador para revisión institucional y legal · 4 de diciembre de 2026.|||Draft for institutional and legal review · December 4, 2026.
 1. Alcance|||1. Scope
@@ -261,6 +267,29 @@ Taller de trabajo|||Workshop
 Pasarela industrial · modelo 3D|||Industrial walkway · 3D model
 Lector, semáforo y botonera · modelos 3D|||Reader, signal light and buttons · 3D models
 Vista aérea del entorno|||Aerial view of the environment
+Guía en la nave industrial|||Guide inside the industrial building
+Preparación del equipo de protección|||Preparing personal protective equipment
+Control de acceso a la nave|||Access control at the industrial building
+Simulación de incendio en la nave|||Simulated fire inside the industrial building
+Práctica con autoelevador|||Forklift training exercise
+Dron de inspección exterior|||Outdoor inspection drone
+Inspección aérea del depósito|||Aerial inspection of the warehouse
+Protecciones del tanque|||Tank safety barriers
+Resultado de la evaluación|||Assessment result
+Guía en la nave industrial · Artbook actualizado|||Guide inside the industrial building · Updated artbook
+Preparación del equipo de protección · Artbook actualizado|||Preparing personal protective equipment · Updated artbook
+Control de acceso a la nave · Artbook actualizado|||Access control at the industrial building · Updated artbook
+Simulación de incendio en la nave · Artbook actualizado|||Simulated fire inside the industrial building · Updated artbook
+Práctica con autoelevador · Artbook actualizado|||Forklift training exercise · Updated artbook
+Dron de inspección exterior · Artbook actualizado|||Outdoor inspection drone · Updated artbook
+Inspección aérea del depósito · Artbook actualizado|||Aerial inspection of the warehouse · Updated artbook
+Protecciones del tanque · Artbook actualizado|||Tank safety barriers · Updated artbook
+Resultado de la evaluación · Artbook actualizado|||Assessment result · Updated artbook
+124 PÁGINAS · PDF · 31 MB|||124 PAGES · PDF · 31 MB
+Artbook de desarrollo|||Development artbook
+Capturas del entorno, equipamiento, prácticas e interfaces del simulador.|||Screenshots of the simulator environment, equipment, exercises and interfaces.
+Archivo pesado (31 MB). Recomendamos descargarlo en una PC conectada a Wi‑Fi.|||Large file (31 MB). We recommend downloading it on a PC connected to Wi‑Fi.
+Ver y descargar artbook ↗|||View and download artbook ↗
 Nuevo guía virtual en el entorno real de SafeVR|||New virtual guide in the actual SafeVR environment
 Contacto y generación de reportes de SafeVR.|||SafeVR support and issue reports.
 Política de privacidad de SafeVR.|||SafeVR privacy policy.
@@ -317,6 +346,13 @@ def build(page):
     for link in root.xpath("//*[@data-lang-link='en']"):
         link.set("href", page + ".en.html")
         link.set("aria-current", "page")
+    for downloads in root.xpath("//*[contains(concat(' ', normalize-space(@class), ' '), ' document-downloads ')]"):
+        spanish = downloads.xpath("./a[@hreflang='es']")[0]
+        english = downloads.xpath("./a[@hreflang='en']")[0]
+        downloads.remove(english)
+        downloads.insert(0, english)
+        english.set("class", "btn")
+        spanish.set("class", "secondary")
     root.xpath("//link[@rel='canonical']")[0].set("href", f"https://mpiccolidev.github.io/SafeVR/{page}.en.html")
     if page == "index":
         root.xpath("//meta[@property='og:locale']")[0].set("content", "en_US")

@@ -8,7 +8,10 @@ URL prevista: https://mpiccolidev.github.io/SafeVR/ (si se usa esa cuenta y nomb
 - External Support Link: support.html
 - Terms of Service: terms.html
 - English pages: index.en.html, privacy.en.html, support.en.html, terms.en.html.
-- Downloadable Spanish PDFs: docs/SafeVR_Manual_de_usuario.pdf, docs/SafeVR_Ficha_instructor.pdf, docs/SafeVR_Guia_comercial.pdf. English editions can be added to the same section once provided.
+- Downloadable Spanish PDFs: docs/SafeVR_Manual_de_usuario.pdf, docs/SafeVR_Ficha_instructor.pdf, docs/SafeVR_Guia_comercial.pdf.
+- Downloadable English PDFs: docs/SafeVR_User_Manual.pdf, docs/SafeVR_Instructor_Form.pdf, docs/SafeVR_Sales_Guide.pdf.
+- Complete development artbook: 124 pages, 31 MB, linked from the download card to the publicly accessible original in the project Drive folder. The card recommends a PC and Wi-Fi.
+- New gallery images in `assets/gallery/` are extracted directly from `SafeVR_Artbook_actualizado.pdf` supplied in the project Drive folder. Source pages: `guia_actual` 80, `equipo_actual` 86, `acceso_actual` 101, `incendio` 106, `auto_elevador` 107, `dron_inspeccion` 109, `inspeccion_aerea` 110, `tanque_actual` 105, `resultado` 124. Converted to WebP for the site.
 
 To update the English pages after editing Spanish copy, run `python3 tools/build_english.py` (requires `lxml`). The builder stops if new visible text lacks a translation. The theme and ES/EN selectors are shared by all four pages; the English support form also produces an English report.
 
