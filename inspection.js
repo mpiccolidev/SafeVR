@@ -13,7 +13,12 @@
     marker.className = 'inspection-marker';
     marker.setAttribute('aria-hidden','true');
     label.before(marker);
-    return {section,anchor,marker};
+    section.classList.add('inspection-frame-section');
+    const frame = document.createElement('span');
+    frame.className = 'inspection-embrace';
+    frame.setAttribute('aria-hidden','true');
+    section.append(frame);
+    return {section,anchor,marker,frame};
   }).filter(Boolean);
   if (stations.length < 2) return;
 
@@ -21,7 +26,35 @@
   route.className = 'inspection-route';
   route.setAttribute('aria-hidden','true');
   main.append(route);
-  let start = 0, end = 1, queued = false;
+  let start = 0, end = 1, queued = false, current = -1, dwellTimer;
+  const reduced = matchMedia('(prefers-reduced-motion:reduce)');
+  function clearDwell() {
+    clearTimeout(dwellTimer);
+    stations.forEach(station => station.section.classList.remove('is-dwelling'));
+  }
+  function embrace(station) {
+    const {section,frame} = station;
+    const box = section.getBoundingClientRect();
+    const target = section.querySelector('.split') || section.querySelector('.wrap.section') || section;
+    const content = target.getBoundingClientRect();
+    const pad = innerWidth <= 700 ? 8 : 14;
+    const height = Math.min(content.height + pad * 2, 700);
+    const top = content.height + pad * 2 > height
+      ? Math.min(Math.max(scrollY + 100 - (content.top + scrollY), -pad), content.height - height + pad)
+      : -pad;
+    frame.style.left = `${content.left - box.left - pad}px`;
+    frame.style.top = `${content.top - box.top + top}px`;
+    frame.style.width = `${content.width + pad * 2}px`;
+    frame.style.height = `${height}px`;
+    section.classList.add('is-dwelling');
+  }
+  function armDwell() {
+    if (reduced.matches || navigator.connection?.saveData || current < 0 || document.hidden) return;
+    const station = stations[current];
+    const box = station.section.getBoundingClientRect();
+    if (box.bottom < 100 || box.top > innerHeight - 100) return;
+    dwellTimer = setTimeout(() => embrace(station), 850);
+  }
   const position = el => el.getBoundingClientRect().top + scrollY;
   function measure() {
     const mainTop = position(main);
@@ -44,16 +77,25 @@
     const progress = Math.max(0,Math.min(1,(cursor-start)/(end-start || 1)));
     route.style.setProperty('--route-progress',progress.toFixed(4));
     route.style.setProperty('--route-dot-y',`${progress * Math.max(0,end-start)}px`);
-    let current = -1;
-    stations.forEach((station,i) => {if (station.y <= cursor) current = i});
+    let next = -1;
+    stations.forEach((station,i) => {if (station.y <= cursor) next = i});
+    if (next !== current) clearDwell();
+    current = next;
     stations.forEach((station,i) => {
       station.anchor.classList.toggle('is-current',i === current);
       station.anchor.classList.toggle('is-visited',i < current);
     });
+    clearTimeout(dwellTimer);
+    armDwell();
   }
-  function schedule(){if(!queued){queued=true;requestAnimationFrame(update)}}
+  function schedule(){
+    clearDwell();
+    if(!queued){queued=true;requestAnimationFrame(update)}
+  }
   addEventListener('scroll',schedule,{passive:true});
-  addEventListener('resize',measure,{passive:true});
+  addEventListener('resize',() => {clearDwell();measure()},{passive:true});
+  document.addEventListener('visibilitychange',() => {clearDwell();if (!document.hidden) armDwell()});
+  reduced.addEventListener('change',() => {clearDwell();armDwell()});
   if ('ResizeObserver' in window) new ResizeObserver(measure).observe(main);
   measure();
 })();
