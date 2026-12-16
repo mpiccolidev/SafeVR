@@ -25,7 +25,13 @@
   const position = el => el.getBoundingClientRect().top + scrollY;
   function measure() {
     const mainTop = position(main);
-    stations.forEach(station => station.y = position(station.marker) + station.marker.offsetHeight / 2);
+    const mobile = matchMedia('(max-width:700px)').matches;
+    const railCenter = route.getBoundingClientRect().left + route.offsetWidth / 2;
+    stations.forEach(station => {
+      if (mobile) station.marker.style.removeProperty('left');
+      else station.marker.style.left = `${railCenter - station.anchor.getBoundingClientRect().left - station.marker.offsetWidth / 2}px`;
+      station.y = position(station.marker) + station.marker.offsetHeight / 2;
+    });
     start = stations[0].y;
     end = stations[stations.length-1].y;
     route.style.setProperty('--route-top',`${start-mainTop}px`);
