@@ -50,7 +50,7 @@
     station.target = destination;
     cancelAnimationFrame(station.frame);
     const from = station.progress;
-    if (destination) station.section.classList.add('is-dwelling');
+    if (destination) {station.section.classList.add('is-dwelling');main.classList.add('is-inspecting')}
     const startTime = performance.now();
     const duration = destination ? 2200 : 480;
     function tick(now) {
@@ -58,7 +58,7 @@
       station.progress = from+(destination-from)*ease(t);
       draw(station);
       if (t<1) station.frame = requestAnimationFrame(tick);
-      else if (!destination) station.section.classList.remove('is-dwelling');
+      else if (!destination) {station.section.classList.remove('is-dwelling');main.classList.remove('is-inspecting')}
     }
     station.frame = requestAnimationFrame(tick);
   }
@@ -115,8 +115,15 @@
     const progress = Math.max(0,Math.min(1,(cursor-start)/(end-start || 1)));
     route.style.setProperty('--route-progress',progress.toFixed(4));
     route.style.setProperty('--route-dot-y',`${progress*Math.max(0,end-start)}px`);
-    let next = -1;
-    stations.forEach((station,i) => {if (station.y<=cursor) next=i});
+    let next = -1, nearest = Infinity;
+    const focus = innerHeight*.52;
+    stations.forEach((station,i) => {
+      const y = station.y-scrollY;
+      if (y>80 && y<innerHeight-60 && Math.abs(y-focus)<nearest) {
+        next=i;nearest=Math.abs(y-focus);
+      }
+    });
+    if (next<0) stations.forEach((station,i) => {if (station.y<=cursor) next=i});
     if (next!==current) retract();
     current = next;
     stations.forEach((station,i) => {

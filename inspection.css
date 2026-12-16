@@ -2,7 +2,7 @@
 main{position:relative;overflow:clip}
 .inspection-route{position:absolute;top:var(--route-top,0px);left:max(15px,calc((100% - 1160px)/2 - 30px));height:var(--route-height,0px);width:2px;background:repeating-linear-gradient(to bottom,color-mix(in srgb,var(--accent) 28%,transparent) 0 8px,transparent 8px 16px);pointer-events:none;z-index:1}
 .inspection-route::before{content:"";position:absolute;inset:0;background:var(--accent);transform:scaleY(var(--route-progress,0));transform-origin:top;opacity:.7}
-.inspection-route::after{content:"";position:absolute;left:50%;top:var(--route-dot-y,0px);width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 15%,transparent),0 0 16px var(--accent);transform:translate(-50%,-50%)}
+.inspection-route::after{content:"";position:absolute;left:50%;top:var(--route-dot-y,0px);width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 15%,transparent),0 0 16px var(--accent);transform:translate(-50%,-50%);transition:opacity .2s ease}
 .inspection-station{position:relative}
 .inspection-marker{position:absolute;left:-48px;top:0;width:28px;height:28px;display:block;border:1px solid color-mix(in srgb,var(--accent) 55%,transparent);border-radius:50%;pointer-events:none;z-index:2;transition:transform .4s ease,border-color .4s ease,box-shadow .4s ease}
 .inspection-marker::before,.inspection-marker::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
@@ -38,3 +38,5 @@ main{position:relative;overflow:clip}
 .inspection-traveler{fill:var(--accent);filter:drop-shadow(0 0 5px var(--accent))}
 .inspection-frame-section.is-dwelling .inspection-marker::after{opacity:0}
 @media(prefers-reduced-motion:reduce){.inspection-embrace{display:none}}
+
+main.is-inspecting .inspection-route::after{opacity:0}
