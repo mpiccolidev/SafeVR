@@ -22,3 +22,4 @@ Antes de publicar o presentar a Meta: confirmar responsable institucional, corre
 - Confirmar URL pública exacta (incluyendo mayúsculas) antes de publicar; si cambia, actualizar canonical, Open Graph, JSON-LD y sitemap.
 - En Google Search Console, propiedad de prefijo https://mpiccolidev.github.io/SafeVR/, enviar sitemap.xml e inspeccionar la home y solicitar indexación. Conservar el archivo HTML de verificación existente en GitHub.
 - El video de evaluación se aloja localmente en fragmentos dentro de assets/evaluacion y se carga a pedido.
+- Los videos de YouTube "Safe VR - Visitas" y "Safe VR - Tareas" se cargan con `youtube-videos.js` solo al pulsar reproducir; cada uno incluye un enlace directo a YouTube. La política de privacidad informa sobre el reproductor externo.

@@ -110,6 +110,16 @@ SafeVR: evaluación de la visita.|||SafeVR: visit assessment.
 Demostración del prototipo y de la evaluación del participante.|||Demonstration of the prototype and participant assessment.
 Reproducir evaluación|||Play assessment video
 Video de evaluación · 12,9 MB aproximadamente. Se descarga únicamente al pulsar reproducir; puede consumir datos móviles.|||Assessment video · Approximately 12.9 MB. It downloads only when you press play; mobile data charges may apply.
+MÁS VIDEOS|||MORE VIDEOS
+Visitas y tareas de SafeVR.|||SafeVR visits and tasks.
+Se carga el reproductor de YouTube únicamente al pulsar reproducir.|||The YouTube player loads only when you press play.
+Safe VR — Visitas|||Safe VR — Visits
+Safe VR — Tareas|||Safe VR — Tasks
+Reproducir visitas|||Play visits
+Reproducir tareas|||Play tasks
+▶ Reproducir visitas|||▶ Play visits
+▶ Reproducir tareas|||▶ Play tasks
+Abrir en YouTube ↗|||Open on YouTube ↗
 Activá JavaScript para cargar el video.|||Enable JavaScript to load the video.
 09 / GALERÍA|||09 / GALLERY
 El entorno de SafeVR.|||The SafeVR environment.
@@ -155,7 +165,7 @@ El alojamiento mediante GitHub Pages y los servicios de correo y Meta pueden tra
 política de GitHub|||GitHub privacy policy
 y la|||and the
 política de Meta|||Meta privacy policy
-. No se incorporan scripts externos de analítica en este sitio. La página principal ofrece un video alojado en este mismo sitio, que se descarga únicamente cuando la persona pulsa reproducir.|||. No external analytics scripts are included on this site. The home page offers a video hosted on this website, which is downloaded only when someone presses play.
+. No se incorporan scripts externos de analítica en este sitio. La página principal ofrece un video alojado aquí, que se descarga al pulsar reproducir. También incluye dos videos de YouTube: su reproductor se carga únicamente al pulsar reproducir y YouTube puede tratar datos conforme a su política de privacidad.|||. No external analytics scripts are included on this site. The home page offers a video hosted here, which downloads when you press play. It also includes two YouTube videos: their player loads only when you press play, and YouTube may process data under its privacy policy.
 5. Conservación y seguridad|||5. Retention and security
 Los correos de soporte se conservarán durante el tiempo necesario para gestionar la consulta y cumplir obligaciones aplicables. El plazo y las medidas de conservación de eventuales datos de la app deben definirse antes de su publicación. Evitá enviar contraseñas, datos médicos, identificadores de clientes o información confidencial.|||Support emails are retained for as long as necessary to handle the request and comply with applicable obligations. The retention period and safeguards for any application data must be defined before release. Avoid sending passwords, medical data, client identifiers or confidential information.
 6. Derechos y eliminación de datos|||6. Rights and data deletion
@@ -306,7 +316,7 @@ UNCHANGED = {"SAFE", "VR", "Video", "×", "A", "B", "C", "D1", "D2", "D3", "T", 
              "Unity 6", "72 FPS", "C&S Comunicación y Sistemas S.A. · VR Lab",
              "info@cyssa.com.ar", "vrlab.cys@gmail.com", ".",
              "EXTERNAL SUPPORT / VR LAB", "Sugerencia", "SafeVR", "☀", "Diurno",
-             "ES", "EN"}
+             "ES", "EN", "YouTube"}
 
 def translated(text, missing):
     if not text or not text.strip():
@@ -327,7 +337,7 @@ def build(page):
             continue
         el.text = translated(el.text, missing)
         el.tail = translated(el.tail, missing)
-        for attr in ("alt", "aria-label", "placeholder", "data-title", "data-description", "title", "content"):
+        for attr in ("alt", "aria-label", "placeholder", "data-title", "data-video-title", "data-description", "title", "content"):
             if attr in el.attrib and (attr != "content" or
                     el.get("name") == "description" or
                     el.get("property") in ("og:title", "og:description", "og:image:alt", "twitter:title", "twitter:description")):
